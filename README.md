@@ -371,6 +371,9 @@ to its token count; `NEXVORA_DEBUG=1` prints the budget in force.
 
 ## Development
 
+See [Contributing to Hukix](CONTRIBUTING.md) for setup, issue selection,
+and pull request guidelines.
+
 ```bash
 python3 -m unittest tests.selftest   # 736 tests, no network or API key —
                                      # a scripted mock provider drives the
